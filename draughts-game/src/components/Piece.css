@@ -1,0 +1,26 @@
+.piece {
+  width: 80%;
+  height: 80%;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.piece.red {
+  background-color: #FF0000; /* Red */
+  border: 4px solid #B22222; /* Firebrick for depth */
+}
+
+.piece.white {
+  background-color: #FFFFFF; /* White */
+  border: 4px solid #A9A9A9; /* DarkGray for depth */
+}
+
+.piece.selected {
+  border: 4px solid #DFAF2C; /* Yellow Ochre to indicate selection */
+}
+
+.piece .king-icon {
+  font-size: 24px;
+  color: #FFD700; /* Gold */
+  text-shadow: 1px 1px 2px black;
+}
