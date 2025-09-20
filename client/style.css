@@ -1,0 +1,157 @@
+body {
+  font-family: sans-serif;
+  background: #0b1d3a;
+  color: #eee;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #0f0;
+}
+
+.casino-floor {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+}
+
+.game-instance {
+  background: #0d1b3f;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  border: 1px solid #1a2a55;
+}
+
+.game-instance h2 {
+  margin-top: 0;
+  color: #0a84ff;
+}
+
+.slot-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.slot {
+  background: #1a2a55;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #000;
+}
+
+.slot h3 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+}
+
+.reels {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 150px;
+  background: #0b1d3a;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid #0d1b3f;
+}
+
+.reel {
+  font-size: 2.5rem;
+  margin: 0 8px;
+}
+
+.controls {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+button, select {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #0a84ff;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background .3s;
+}
+
+button:hover {
+  background: #006edc;
+}
+
+button:disabled {
+  background: #444;
+  cursor: not-allowed;
+}
+
+.withdraw-btn {
+  background: #28a745;
+}
+
+.spin-btn {
+  margin-top: 20px;
+  width: 50%;
+  height: 50px;
+  font-size: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+
+.game-status {
+  font-size: 1rem;
+  margin-top: 15px;
+  color: #0f0;
+  height: 20px;
+}
+
+.winner-glow .reels {
+  box-shadow: 0 0 20px 5px gold !important;
+}
+.ready-glow {
+  box-shadow: 0 0 15px 3px #0f0;
+  border: 1px solid #0f0;
+}
+
+.instructions {
+  max-width: 700px;
+  margin: 40px auto 20px;
+  text-align: left;
+  background: #1a2a55;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #000;
+}
+
+.instructions h2 {
+  color: #0f0;
+  margin-top: 0;
+}
+
+.instructions ul {
+  line-height: 1.6;
+}
+
+
+@media(max-width:768px) {
+  .slot-wrap {
+    grid-template-columns: 1fr;
+  }
+  .reels {
+    height: 120px;
+  }
+  .reel {
+    font-size: 2rem;
+  }
+}

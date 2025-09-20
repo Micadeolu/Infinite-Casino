@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Infinite Hub Casino - 5 Games</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>Infinite Hub Casino</h1>
+  <div class="casino-floor">
+    <!-- Game Instance 1 -->
+    <div class="game-instance" id="game-1">
+      <h2>Game 1</h2>
+      <div class="slot-wrap">
+        <div class="slot" id="game-1-playerA">
+          <h3>Player A <span id="balance-1-A">₦1000</span></h3>
+          <div class="reels" id="reels-1-A"><div class="reel">🍒</div><div class="reel">🍋</div><div class="reel">⭐</div></div>
+          <div class="controls">
+            <select id="stake-1-A"><option value="100">₦100</option><option value="200">₦200</option><option value="500">₦500</option></select>
+            <button class="ready-btn" data-game="1" data-player="A">Ready</button>
+            <button class="buy-credits-btn" data-game="1" data-player="A">Buy Credits</button>
+            <button class="withdraw-btn" id="withdraw-1-A" style="display:none;">Withdraw</button>
+          </div>
+        </div>
+        <div class="slot" id="game-1-playerB">
+          <h3>Player B <span id="balance-1-B">₦1000</span></h3>
+          <div class="reels" id="reels-1-B"><div class="reel">🍒</div><div class="reel">🍋</div><div class="reel">⭐</div></div>
+          <div class="controls">
+            <select id="stake-1-B"><option value="100">₦100</option><option value="200">₦200</option><option value="500">₦500</option></select>
+            <button class="ready-btn" data-game="1" data-player="B">Ready</button>
+            <button class="buy-credits-btn" data-game="1" data-player="B">Buy Credits</button>
+            <button class="withdraw-btn" id="withdraw-1-B" style="display:none;">Withdraw</button>
+          </div>
+        </div>
+      </div>
+      <button class="spin-btn" id="spin-1" data-game="1" disabled>SPIN!</button>
+      <div class="game-status" id="status-1"></div>
+    </div>
+    <!-- Game Instance 2 -->
+    <div class="game-instance" id="game-2">
+      <h2>Game 2</h2>
+      <div class="slot-wrap">
+        <div class="slot" id="game-2-playerA">
+          <h3>Player A <span id="balance-2-A">₦1000</span></h3>
+          <div class="reels" id="reels-2-A"><div class="reel">🍒</div><div class="reel">🍋</div><div class="reel">⭐</div></div>
+          <div class="controls">
+            <select id="stake-2-A"><option value="100">₦100</option><option value="200">₦200</option><option value="500">₦500</option></select>
+            <button class="ready-btn" data-game="2" data-player="A">Ready</button>
+            <button class="buy-credits-btn" data-game="2" data-player="A">Buy Credits</button>
+            <button class="withdraw-btn" id="withdraw-2-A" style="display:none;">Withdraw</button>
+          </div>
+        </div>
+        <div class="slot" id="game-2-playerB">
+          <h3>Player B <span id="balance-2-B">₦1000</span></h3>
+          <div class="reels" id="reels-2-B"><div class="reel">🍒</div><div class="reel">🍋</div><div class="reel">⭐</div></div>
+          <div class="controls">
+            <select id="stake-2-B"><option value="100">₦100</option><option value="200">₦200</option><option value="500">₦500</option></select>
+            <button class="ready-btn" data-game="2" data-player="B">Ready</button>
+            <button class="buy-credits-btn" data-game="2" data-player="B">Buy Credits</button>
+            <button class="withdraw-btn" id="withdraw-2-B" style="display:none;">Withdraw</button>
+          </div>
+        </div>
+      </div>
+      <button class="spin-btn" id="spin-2" data-game="2" disabled>SPIN!</button>
+      <div class="game-status" id="status-2"></div>
+    </div>
+    <!-- Game Instance 3 -->
+    <div class="game-instance" id="game-3">
+      <h2>Game 3</h2>
+      <div class="slot-wrap">
+        <div class="slot" id="game-3-playerA">
+          <h3>Player A <span id="balance-3-A">₦1000</span></h3>
+          <div class="reels" id="reels-3-A"><div class="reel">🍒</div><div class="reel">🍋</div><div class="reel">⭐</div></div>
+          <div class="controls">
+            <select id="stake-3-A"><option value="100">₦100</option><option value="200">₦200</option><option value="500">₦500</option></select>
+            <button class="ready-btn" data-game="3" data-player="A">Ready</button>
+            <button class="buy-credits-btn" data-game="3" data-player="A">Buy Credits</button>
+            <button class="withdraw-btn" id="withdraw-3-A" style="display:none;">Withdraw</button>
+          </div>
+        </div>
+        <div class="slot" id="game-3-playerB">
+          <h3>Player B <span id="balance-3-B">₦1000</span></h3>
+          <div class="reels" id="reels-3-B"><div class="reel">🍒</div><div class="reel">🍋</div><div class="reel">⭐</div></div>
+          <div class="controls">
+            <select id="stake-3-B"><option value="100">₦100</option><option value="200">₦200</option><option value="500">₦500</option></select>
+            <button class="ready-btn" data-game="3" data-player="B">Ready</button>
+            <button class="buy-credits-btn" data-game="3" data-player="B">Buy Credits</button>
+            <button class="withdraw-btn" id="withdraw-3-B" style="display:none;">Withdraw</button>
+          </div>
+        </div>
+      </div>
+      <button class="spin-btn" id="spin-3" data-game="3" disabled>SPIN!</button>
+      <div class="game-status" id="status-3"></div>
+    </div>
+    <!-- Game Instance 4 -->
+    <div class="game-instance" id="game-4">
+      <h2>Game 4</h2>
+      <div class="slot-wrap">
+        <div class="slot" id="game-4-playerA">
+          <h3>Player A <span id="balance-4-A">₦1000</span></h3>
+          <div class="reels" id="reels-4-A"><div class="reel">🍒</div><div class="reel">🍋</div><div class="reel">⭐</div></div>
+          <div class="controls">
+            <select id="stake-4-A"><option value="100">₦100</option><option value="200">₦200</option><option value="500">₦500</option></select>
+            <button class="ready-btn" data-game="4" data-player="A">Ready</button>
+            <button class="buy-credits-btn" data-game="4" data-player="A">Buy Credits</button>
+            <button class="withdraw-btn" id="withdraw-4-A" style="display:none;">Withdraw</button>
+          </div>
+        </div>
+        <div class="slot" id="game-4-playerB">
+          <h3>Player B <span id="balance-4-B">₦1000</span></h3>
+          <div class="reels" id="reels-4-B"><div class="reel">🍒</div><div class="reel">🍋</div><div class="reel">⭐</div></div>
+          <div class="controls">
+            <select id="stake-4-B"><option value="100">₦100</option><option value="200">₦200</option><option value="500">₦500</option></select>
+            <button class="ready-btn" data-game="4" data-player="B">Ready</button>
+            <button class="buy-credits-btn" data-game="4" data-player="B">Buy Credits</button>
+            <button class="withdraw-btn" id="withdraw-4-B" style="display:none;">Withdraw</button>
+          </div>
+        </div>
+      </div>
+      <button class="spin-btn" id="spin-4" data-game="4" disabled>SPIN!</button>
+      <div class="game-status" id="status-4"></div>
+    </div>
+    <!-- Game Instance 5 -->
+    <div class="game-instance" id="game-5">
+      <h2>Game 5</h2>
+      <div class="slot-wrap">
+        <div class="slot" id="game-5-playerA">
+          <h3>Player A <span id="balance-5-A">₦1000</span></h3>
+          <div class="reels" id="reels-5-A"><div class="reel">🍒</div><div class="reel">🍋</div><div class="reel">⭐</div></div>
+          <div class="controls">
+            <select id="stake-5-A"><option value="100">₦100</option><option value="200">₦200</option><option value="500">₦500</option></select>
+            <button class="ready-btn" data-game="5" data-player="A">Ready</button>
+            <button class="buy-credits-btn" data-game="5" data-player="A">Buy Credits</button>
+            <button class="withdraw-btn" id="withdraw-5-A" style="display:none;">Withdraw</button>
+          </div>
+        </div>
+        <div class="slot" id="game-5-playerB">
+          <h3>Player B <span id="balance-5-B">₦1000</span></h3>
+          <div class="reels" id="reels-5-B"><div class="reel">🍒</div><div class="reel">🍋</div><div class="reel">⭐</div></div>
+          <div class="controls">
+            <select id="stake-5-B"><option value="100">₦100</option><option value="200">₦200</option><option value="500">₦500</option></select>
+            <button class="ready-btn" data-game="5" data-player="B">Ready</button>
+            <button class="buy-credits-btn" data-game="5" data-player="B">Buy Credits</button>
+            <button class="withdraw-btn" id="withdraw-5-B" style="display:none;">Withdraw</button>
+          </div>
+        </div>
+      </div>
+      <button class="spin-btn" id="spin-5" data-game="5" disabled>SPIN!</button>
+      <div class="game-status" id="status-5"></div>
+    </div>
+  </div>
+</div>
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
